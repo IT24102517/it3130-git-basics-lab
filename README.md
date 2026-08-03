@@ -26,3 +26,7 @@ git log
 git remote
 
 git push
+
+## What I learned
+
+I learned that Git uses a working directory, staging area, and repository to manage changes. Staging lets me choose exactly what will be included in the next commit, and commits save snapshots of my work. I also learned how to connect a local repository to GitHub and push changes to a remote repository.
